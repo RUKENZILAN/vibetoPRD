@@ -6,7 +6,6 @@ Turns a one-sentence product idea into a structured product document: discovery 
 
 Web: https://vibetoprd-dccc.vercel.app/
 
-*The screenshot shows the built-in example project, which was written by hand to demonstrate the format.*
 
 ## Why
 
@@ -81,3 +80,4 @@ Opening `index.html` directly in a browser shows the interface and the example p
 
   <img width="2400" height="1800" alt="screenshot-en" src="https://github.com/user-attachments/assets/4bae0864-80ee-41aa-aaea-e772fe10a0f5" />
 
+*The screenshot shows the built-in example project, which was written by hand to demonstrate the format.*
