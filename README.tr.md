@@ -78,3 +78,6 @@ Canlı üretim için Claude artifact çalışma zamanı gerekir. Kendi kopyanı 
 - Kendi backend'i olan bağımsız sürüm
 - Prompt değişikliklerinde çıktı kalitesini ölçmek için sabit bir test fikri seti
 - Denetçi önerilerini tek tıkla uygulama
+
+  <img width="2400" height="1800" alt="screenshot-tr" src="https://github.com/user-attachments/assets/40776382-68e8-4b6b-bafe-0b113664e5fe" />
+
