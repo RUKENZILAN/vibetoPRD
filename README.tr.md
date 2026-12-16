@@ -4,9 +4,8 @@
 
 Tek cümlelik bir ürün fikrini yapılandırılmış bir ürün dokümanına dönüştürür: keşif notları, PRD, kullanıcı hikayeleri, teknik mimari, risk analizi ve eleştirel değerlendirme.
 
-![Vibe-to-PRD, örnek projeyi gösteren Türkçe arayüz](docs/screenshot-tr.png)
+Web: https://vibetoprd-dccc.vercel.app/
 
-*Ekran görüntüsünde, formatı göstermek için elle yazılmış yerleşik örnek proje yer alıyor.*
 
 ## Neden
 
