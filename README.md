@@ -4,7 +4,7 @@
 
 Turns a one-sentence product idea into a structured product document: discovery notes, PRD, user stories, technical architecture, risk analysis and a critical review.
 
-![Vibe-to-PRD, English interface showing the example project](docs/screenshot-en.png)
+Web: https://vibetoprd-dccc.vercel.app/
 
 *The screenshot shows the built-in example project, which was written by hand to demonstrate the format.*
 
