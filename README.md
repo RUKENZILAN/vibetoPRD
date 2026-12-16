@@ -78,3 +78,6 @@ Opening `index.html` directly in a browser shows the interface and the example p
 - Standalone version with its own backend
 - A fixed set of test ideas to measure output quality across prompt changes
 - One-click application of reviewer suggestions
+
+  <img width="2400" height="1800" alt="screenshot-en" src="https://github.com/user-attachments/assets/4bae0864-80ee-41aa-aaea-e772fe10a0f5" />
+
